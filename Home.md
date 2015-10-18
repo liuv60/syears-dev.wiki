@@ -25,7 +25,7 @@
     表:ST_Surname
     接口定义：/common/surname/list
 
-###/person/add
+###/person/save
     接口要求：保存个人信息
     表：ST_PersonInfo
     接口定义：
