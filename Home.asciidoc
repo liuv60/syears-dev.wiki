@@ -1,7 +1,7 @@
 * ////
 * 接口要求：获取全部生肖信息
-` 表：ST_AnimalSign `
- `接口定义：/common/animalsign/list `
+表：ST_AnimalSign `
+接口定义：/common/animalsign/list `
 * ////
 * 接口要求：获取行政区划
 * 表：ST_City
